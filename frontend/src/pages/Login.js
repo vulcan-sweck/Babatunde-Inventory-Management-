@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import api from '../config/api';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import './Login.css';
 
 export default function Login() {
@@ -75,6 +75,9 @@ export default function Login() {
               'Sign In'
             )}
           </button>
+          <div className="login-footer">
+            <p><Link to="/forgot-password">Forgot your password?</Link></p>
+          </div>
         </form>
       </div>
     </div>
